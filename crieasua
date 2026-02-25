@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oração Mais Poderosa do Mundo</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: #333;
+    }
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+        color: white;
+    }
+    .hero h1 {
+        font-size: 42px;
+        margin-bottom: 20px;
+    }
+    .hero p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: auto;
+        opacity: 0.9;
+    }
+    .container {
+        max-width: 900px;
+        margin: -40px auto 50px;
+        background: white;
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    h2 {
+        margin-top: 40px;
+        color: #2a5298;
+    }
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 15px;
+    }
+    textarea {
+        width: 100%;
+        min-height: 90px;
+        margin-top: 8px;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        resize: vertical;
+        font-size: 14px;
+    }
+    .cta {
+        margin-top: 40px;
+        text-align: center;
+    }
+    .cta button {
+        background: #2a5298;
+        color: white;
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .cta button:hover {
+        background: #1e3c72;
+    }
+    .instructions {
+        background: #f0f4ff;
+        padding: 20px;
+        border-left: 5px solid #2a5298;
+        border-radius: 8px;
+        margin-bottom: 30px;
+    }
+    footer {
+        text-align: center;
+        padding: 30px;
+        color: white;
+        font-size: 14px;
+        opacity: 0.8;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>✨ A Oração Mais Poderosa do Mundo</h1>
+    <p>Preencha as quatro etapas abaixo e transforme suas palavras em uma oração profunda, personalizada e espiritual.</p>
+</div>
+
+<div class="container">
+
+    <div class="instructions">
+        <strong>Como funciona:</strong><br>
+        1️⃣ Preencha cada etapa com suas próprias palavras.<br>
+        2️⃣ Copie tudo.<br>
+        3️⃣ Cole no ChatGPT e escreva:<br><br>
+        <em>"Transforme minhas respostas na Oração Mais Poderosa do Mundo, em texto único, profundo e emocionante."</em>
+    </div>
+
+    <h2>1ª Etapa – Gratidão 🙏</h2>
+    <label>Sou grato(a) pela minha vida porque:</label>
+    <textarea></textarea>
+
+    <label>Sinto a presença de Deus quando:</label>
+    <textarea></textarea>
+
+    <label>Pessoas que me inspiram:</label>
+    <textarea></textarea>
+
+    <label>Pessoas que admiro:</label>
+    <textarea></textarea>
+
+    <h2>2ª Etapa – Conexão 🤝</h2>
+    <label>Quero me conectar espiritualmente com:</label>
+    <textarea></textarea>
+
+    <label>Pessoas que incluo nesta oração:</label>
+    <textarea></textarea>
+
+    <label>Intenção que compartilho com elas:</label>
+    <textarea></textarea>
+
+    <h2>3ª Etapa – Intercessão pelo Mundo 🌍</h2>
+    <label>Problemas do mundo que tocam meu coração:</label>
+    <textarea></textarea>
+
+    <label>Problemas da minha cidade/região:</label>
+    <textarea></textarea>
+
+    <label>Como desejo ser instrumento de mudança:</label>
+    <textarea></textarea>
+
+    <h2>4ª Etapa – Meus Pedidos Pessoais ✨</h2>
+    <label>Pedido 1:</label>
+    <textarea></textarea>
+
+    <label>Pedido 2:</label>
+    <textarea></textarea>
+
+    <label>Pedido 3:</label>
+    <textarea></textarea>
+
+    <div class="cta">
+        <button onclick="alert('Selecione tudo (Ctrl+A), copie e cole no ChatGPT.')">
+            📋 Copiar e Criar Minha Oração
+        </button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 - Movimento Oração Mais Poderosa do Mundo
+</footer>
+
+</body>
+</html>
